@@ -1,0 +1,43 @@
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# --- Go build outputs ---
+bin/
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.out
+
+# --- Go module cache (shouldn't be inside repo, but just in case) ---
+/vendor/
+
+# --- Logs / debug dumps ---
+*.log
+debug-html/
+*.html
+
+# --- Scraper outputs (your runs) ---
+data/
+*.jsonl
+failed_pages.txt
+page1.html
+
+# --- Temporary files ---
+tmp/
+temp/
+*.tmp
+
+# --- Env / secrets ---
+.env
+.env.*
+!.env.example
+*.key
+*.pem

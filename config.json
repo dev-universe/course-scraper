@@ -1,0 +1,22 @@
+{
+  "base_url": "https://syllabus.aoyama.ac.jp/",
+  "years": [2025],
+  "bu": "BU1",
+  "dl": "ja",
+
+  "requests_per_second": 15.0,
+  "burst": 30,
+
+  "jobs_workers": 1,
+  "page_workers": 14,
+
+  "output_dir": "data",
+  "user_agent": "Mozilla/5.0 (compatible; aoyama-course-scraper/1.0)",
+
+  "progress_every_pages": 10,
+
+  "campuses": [
+    { "name": "both", "params": { "CP1": "on", "CP4": "on" } }
+  ]
+
+}
